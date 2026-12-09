@@ -52,6 +52,7 @@ Modelagem dimensional · Esquema estrela · KPIs · Dashboards · Storytelling c
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
+| [**GTA VI Search Mode · Brasil**](https://maribarbalho.github.io/projetos/gta6-search-mode-brasil) · [repositório](https://github.com/maribarbalho/gta6-search-mode-brasil) | O interesse do Brasil por GTA VI, do primeiro trailer à estreia, com dados públicos do Google Trends, da Wikipédia, do YouTube e da Rockstar | Power BI, Power Query, DAX |
 | [**Logistics Performance Analytics**](https://maribarbalho.github.io/projetos/logistics-performance-analytics) · [repositório](https://github.com/maribarbalho/logistics-performance-analytics) | Case de BI que integra dados em CSV, Excel, JSON e XML para analisar entregas, frota, produtos e atendimento | Power BI, Power Query, DAX |
 | [**Finance Flow**](https://maribarbalho.github.io/projetos/finance-flow-analytics) · [repositório](https://github.com/maribarbalho/finance-flow-analytics) | Recebimentos e pagamentos analisados por período, concentração de clientes e fornecedores, tendências e pontualidade | Power BI, Power Query, DAX |
 | [**Obesidade em Dados**](https://maribarbalho.github.io/projetos/analise-obesidade) · [repositório](https://github.com/maribarbalho/obesidade-em-dados) | Hábitos alimentares, estilo de vida e perfil de 2.111 respondentes: quais fatores aparecem associados aos níveis mais altos de obesidade | Power BI, Power Query, DAX |
